@@ -13,14 +13,14 @@ This list will continue to grow. This page may not.
 
 
 ### Shut up, tell me what to do.
-git clone https://github.com/MediaButler/MediaButler.git
-cd MediaButler
-cp settings.example.json settings.json
-cp apiauth.example.json apiauth.json
-nano settings.json
-nano apiauth.json
-npm install
-node app.js
+    git clone https://github.com/MediaButler/MediaButler.git
+    cd MediaButler
+    cp settings.example.json settings.json
+    cp apiauth.example.json apiauth.json
+    nano settings.json
+    nano apiauth.json
+    npm install
+    node app.js
 
 invite bot to your server ( https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0 )
 
