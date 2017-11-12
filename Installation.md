@@ -22,7 +22,8 @@ This list will continue to grow. This page may not.
     npm install
     node app.js
 
-invite bot to your server ( https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0 )
+invite bot to your server
+    https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0
 
 say .help
 If you run into issues, please check us on our discord (see README.md) and someone should be able to help you.
