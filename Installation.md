@@ -4,7 +4,7 @@
 
 It currently works using API's from:
 
-TheTVDb, TheMovieDb, Sonarr, PlexPy
+TheTVDb, TheMovieDb, Sonarr, Lidarr, PlexPy
 This list will continue to grow. This page may not.
 
 2) Discord App Id + Bot login (https://discordapp.com/developers/applications/me)
