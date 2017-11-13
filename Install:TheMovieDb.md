@@ -6,6 +6,7 @@ https://www.themoviedb.org/settings/api
 And you should find the key under "API Key (v3 auth)"
 
 Open up the apiauth.json file and edit the section
+
     {
       "themoviedbkey": "TMDB_API_KEY_HERE"
     }
