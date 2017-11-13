@@ -19,6 +19,11 @@ Then invite bot to your server
 
 Replace `<DISCORD_APP_ID>` with the App ID from the Install:Discord page
 
-    say .help
+### Starting the bot
+To start the bot it's quite simple just run
+
+    npm start
+
+The application runs in the foreground, so we would recommend something like screen to allow you to run it in the background.
 
 If you run into issues, please check us on our discord (see README.md) and someone should be able to help you.
