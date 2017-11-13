@@ -16,6 +16,7 @@ Follow instructions located at each individual section, requirements for basic c
 
 Then invite bot to your server
 `https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0`
+
 Replace `<DISCORD_APP_ID>` with the App ID from the Install:Discord page
 
     say .help
