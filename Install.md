@@ -1,4 +1,4 @@
-### Installing MediaButler
+## Installing MediaButler
 
 Installation of this bot can feel a little complex, it's intention is to connect to a lot of other apps that you are likely running, so every app will need to be configured. Plus there's Discord, TVDB and TMDB to contend with. 
 
