@@ -1,29 +1,23 @@
-### Things you will need
+### Installing MediaButler
 
-1) PleX installation with all the trimmings, as this is more of a proof of concept project right now, the idea is to get as many things "working" as we can, we expect you will have setups similar to ours, or at least the features you intend to use.
+Installation of this bot can feel a little complex, it's intention is to connect to a lot of other apps that you are likely running, so every app will need to be configured. Plus there's Discord, TVDB and TMDB to contend with. 
 
-It currently works using API's from:
+Since these subjects are covered deeper in other topics, we will keep this quite simple so you can get to the stages where they are relevant.
 
-TheTVDb, TheMovieDb, Sonarr, Lidarr, PlexPy
-This list will continue to grow. This page may not.
-
-2) Discord App Id + Bot login (https://discordapp.com/developers/applications/me)
-3) nodejs, npm.
-4) clone of this repository
-
-
-### Shut up, tell me what to do.
+### Basic Installation
     git clone https://github.com/MediaButler/MediaButler.git
     cd MediaButler
     cp settings.example.json settings.json
     cp apiauth.example.json apiauth.json
-    nano settings.json
-    nano apiauth.json
     npm install
-    npm start
 
-invite bot to your server
-    https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0
+### Next steps
+Follow instructions located at each individual section, requirements for basic commands are Discord, TVDb, TMDb. The rest are optional if you don't plan to use them.
 
-say .help
+Then invite bot to your server
+`https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0`
+Replace `<DISCORD_APP_ID>` with the App ID from the Install:Discord page
+
+    say .help
+
 If you run into issues, please check us on our discord (see README.md) and someone should be able to help you.
