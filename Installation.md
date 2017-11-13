@@ -20,7 +20,7 @@ This list will continue to grow. This page may not.
     nano settings.json
     nano apiauth.json
     npm install
-    node app.js
+    npm start
 
 invite bot to your server
     https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0
