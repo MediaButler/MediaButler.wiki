@@ -4,7 +4,7 @@ We aren't going to get into the whole "how to install Sonarr" here, they do a ve
 
     Settings > General
 
-![](http://sdsd)
+![](https://github.com/MediaButler/wiki-stuff/raw/master/sonarr/sonarr-settings-general.png)
 
 Based on the information in this picture this would fill out the following pieces of the `apiauth.json` file. This one has been filled out with the info from the 
 
