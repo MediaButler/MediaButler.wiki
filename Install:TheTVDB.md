@@ -1,3 +1,7 @@
+# Quick Note
+This is only required for the public-bot branch as it may not have a link to Sonarr due to public commands. Since PR #22 It now uses Sonarr.
+
+
 ## TheTVDb API
 We use TheTVDb API directly for the `tv` command available, as this is public software, we should not be sharing our keys. So you'll need to go to their website and register for an API Key.
 
