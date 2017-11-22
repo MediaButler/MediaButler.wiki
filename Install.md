@@ -8,7 +8,6 @@ Since these subjects are covered deeper in other topics, we will keep this quite
     git clone https://github.com/MediaButler/MediaButler.git
     cd MediaButler
     cp settings.example.json settings.json
-    cp apiauth.example.json apiauth.json
     npm install
 
 ### Next steps
