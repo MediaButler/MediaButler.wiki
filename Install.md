@@ -11,8 +11,6 @@ Since these subjects are covered deeper in other topics, we will keep this quite
     npm install
 
 ### Next steps
-Follow instructions located at each individual section, requirements for basic commands are Discord, TVDb, TMDb. The rest are optional if you don't plan to use them.
-
 Then invite bot to your server
 `https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0`
 
