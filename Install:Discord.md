@@ -23,4 +23,16 @@ This will give the bot an actual Discord account and a way for it to interact. Y
 
 ![](https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-bot-made-token.png)
 
-    Click Reveal Token and copy what it says there into the "token" section of settings.json
+    Click Reveal Token and copy what it says there into the "token" section of settings.json. This is also the token for use with creating the Docker container.
+
+![]https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-generate-url.png
+
+    Click the Generate OAuth2 URL button.
+
+![]https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-generate-url.png
+
+    Check the box for bot, click the Copy button, paste the URL in a new tab/window.
+
+![]https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-authorize-bot.png
+
+    Select your Server from the drop-down, click Authorize, and prove you're not a robot. Your bot should now be in your Server and should've sent you a PM.
