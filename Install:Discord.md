@@ -29,7 +29,7 @@ This will give the bot an actual Discord account and a way for it to interact. Y
 
     Click the Generate OAuth2 URL button.
 
-![](https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-generate-url.png)
+![](https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-generate-url_2.png)
 
     Check the box for bot, click the Copy button, paste the URL in a new tab/window.
 
