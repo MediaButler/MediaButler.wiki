@@ -12,10 +12,7 @@ Click on New App
 ### Step 2
 ![](https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-new-app.png)
 
-Fill out App Name (This will be the name of your bot)
-Add Description (although it is optional)
-Add Image (also Optional, this will be the bot's Avatar, all options are changeable later)
-Save Changes.
+Fill out App Name (This will be the name of your bot), add a description (although it is optional), add an image (also optional, this will be the bot's Avatar, all options are changeable later), and save your changes.
 
 ### Step 3
 ![](https://github.com/MediaButler/wiki-stuff/raw/master/discord/discord-create-bot-user.png)
