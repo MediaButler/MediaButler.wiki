@@ -23,4 +23,7 @@ To start the bot it's quite simple just run
 
 The application runs in the foreground, so we would recommend something like screen to allow you to run it in the background.
 
+## Docker
+We also have a [Docker image](https://hub.docker.com/r/tronyx/docker-mediabutler/ "docker-mediabutler") available as well.
+
 If you run into issues, please check us on our discord (see README.md) and someone should be able to help you.
