@@ -17,6 +17,7 @@ Table of contents
 ### Permissions and Requirements
 
 Minimum permission level: 3 (Administrator Role)
+
 Depends on: Radarr
 
 ### Examples
