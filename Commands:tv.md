@@ -12,7 +12,7 @@ Table of contents
     
     [Pulls info for series or anime.]
     
-    usage :: +tv <show>
+    usage :: !tv <show>
 
 
 ### Permissions and Requirements
