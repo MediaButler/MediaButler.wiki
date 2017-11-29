@@ -17,12 +17,12 @@ MediaButler requires the following information to act correctly:
 * DefaultRootPath
 
 Otherwise you will end up with an error that looks something like this:
-![radarr-addfilm-fail](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/radarr-addfilm-fail.png)
+![radarr-addfilm-fail](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/radarr/radarr-addfilm-fail.png)
 
 ## Getting the Information I need
 
 Getting the URL from Radarr is relatively easy, it can be built from the information provided in this screen:
-![sonarr-settings-general](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/radarr/radarr-settings-general.png)
+![radarr-settings-general](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/radarr/radarr-settings-general.png)
 
 From this, we can take our URL to be `http://127.0.0.1:7878/radarr` and our apikey to be `9e13a7a0169f4bf1891292c14ee756b`
 
