@@ -25,7 +25,8 @@ The application runs in the foreground, so we would recommend something like scr
 
 ## Docker Installation
 
-Please see the Install:Docker wiki page
+Please see the [Install:Docker](https://github.com/MediaButler/MediaButler/wiki/Install:Docker) wiki page
 
+## Support
 
-If you run into issues, please check us on our discord (see README.md) and someone should be able to help you.
+Support is available at the [Support](https://github.com/MediaButler/MediaButler/wiki/Support) wiki page
