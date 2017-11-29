@@ -1,4 +1,4 @@
-# AddFilm Command
+# NowPlaying Command
 
 Table of contents
 1. [Help output](#help-output)
