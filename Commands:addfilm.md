@@ -18,7 +18,7 @@ Table of contents
 
   Minimum permission level: 3 (Administrator Role)
 
-  Depends on: Radarr
+  Depends on: [Radarr](https://github.com/MediaButler/MediaButler/wiki/Setup:Radarr)
 
   Related Commands: [film](https://github.com/MediaButler/MediaButler/wiki/Commands:film)
 
