@@ -13,7 +13,7 @@ Table of contents
     [Kills stream playing from Plex. Gives optional reason
     REQUIRES PLEX PASS]
     
-    usage :: +kill <streamId> [reason]
+    usage :: !kill <streamId> [reason]
 
 
 ### Permissions and Requirements
