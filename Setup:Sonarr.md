@@ -18,7 +18,7 @@ MediaButler requires the following information to act correctly:
 Otherwise you will end up with an error that looks something like this:
 ![sonarr-addtv-fail](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/sonarr-addtv-fail.png)
 
-### Getting the Information I need
+## Getting the Information I need
 
 Getting the URL from Sonarr is relatively easy, it can be built from the information provided in this screen:
 ![sonarr-settings-general](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/sonarr-settings-general.png)
