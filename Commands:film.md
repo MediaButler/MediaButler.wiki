@@ -12,7 +12,7 @@ Table of contents
     
     [Pulls info for a film]
     
-    usage :: +film <movie name>
+    usage :: !film <movie name>
 
 
 ### Permissions and Requirements
