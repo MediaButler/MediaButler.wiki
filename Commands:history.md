@@ -12,7 +12,7 @@ Table of contents
     
     [Pulls the <user>'s last [limit] history items]
     
-    usage :: +history <user> [limit]
+    usage :: !history <user> [limit]
 
 
 ### Permissions and Requirements
