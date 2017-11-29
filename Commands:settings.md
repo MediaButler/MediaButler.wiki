@@ -25,5 +25,5 @@ Table of contents
 
 ### Examples
 
-IMPORTANT: Please do not run this command unless otherwise directed to by support staff on the Discord Server or at another part in this [wiki](https://github.com/MediaButler/MediaButler/wiki). Using this command without knowing its impacts can have negative impacts on your usage with this bot.
+IMPORTANT: Please do not run this command unless otherwise directed to by support staff on the [Discord server](https://discord.gg/nH9t5sm) or at another part in this [wiki](https://github.com/MediaButler/MediaButler/wiki). Using this command without knowing its impacts can have negative impacts on your usage with this bot.
 
