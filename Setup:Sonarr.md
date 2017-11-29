@@ -1,4 +1,4 @@
-# Sonarr
+# Sonarr Setup
 
 Table of contents:
 1. [Introduction](#introduction)
