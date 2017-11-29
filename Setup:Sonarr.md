@@ -32,7 +32,7 @@ The DefaultProfileId is a minor level of complexity, however using the informati
 From what comes back out you need to find the "name" of the profile you want then underneath it (under items) you will see "id", it's this id that you want to use. In my instance the Profile I wanted was "HDTV-720p" which on a default Sonarr installation is ProfileID "3"
 
 
-### Setting the bot
+## Setting the bot
 
 Go to the bot on Discord and perform the following commands:
 
