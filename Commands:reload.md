@@ -12,7 +12,7 @@ Table of contents
     
     [Reloads the command file, if it's been updated or modified.]
     
-    usage :: +reload <commandname>
+    usage :: !reload <commandname>
 
 
 ### Permissions and Requirements
