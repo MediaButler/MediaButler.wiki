@@ -5,7 +5,7 @@ Table of contents:
 2. [Getting the Information I need](#getting-the-information-i-need)
 3. [Setting the bot](#setting-the-bot)
 
-## Introduction
+## Introduction
 
 To setup Sonarr to work on certain commands (like. addtv) we must configure MediaButler with some information.
 MediaButler requires the following information to act correctly:
