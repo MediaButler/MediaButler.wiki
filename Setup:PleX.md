@@ -47,4 +47,4 @@ Well... the kill command is probably the best first example to do. Give it a whi
 
 ![plex-setup-endtest](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/plex/plex-setup-endtest.png)
 
-![plex-kill-sucess](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/plex/plex-kill-sucess.png)
+![plex-kill-sucess](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/plex/plex-kill-sucess.PNG)
