@@ -1,6 +1,7 @@
  - [Home](https://github.com/MediaButler/MediaButler/wiki)
  - [Install](https://github.com/MediaButler/MediaButler/wiki/Install)
  - - [Discord](https://github.com/MediaButler/MediaButler/wiki/Install:Discord)
+ - - [Docker](https://github.com/MediaButler/MediaButler/wiki/Install:Docker)
  - [Setup](https://github.com/MediaButler/MediaButler/wiki/Setup)
  - - [PleX](https://github.com/MediaButler/MediaButler/wiki/Setup:PleX)
  - - [PlexPy](https://github.com/MediaButler/MediaButler/wiki/Setup:PlexPy)
