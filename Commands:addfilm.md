@@ -29,3 +29,7 @@ Table of contents
     !addfilm tt0078748 HDTV-1080p
     
     !addfilm tt0078748 HDTV-1080p /mnt/media/FILM
+
+Output example:
+
+![addfilm-example-output](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/commands/addfilm-example-output.png)
