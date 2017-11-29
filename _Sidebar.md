@@ -27,3 +27,4 @@
  - - [tonight](https://github.com/MediaButler/MediaButler/wiki/Commands:tonight)
  - - [tv](https://github.com/MediaButler/MediaButler/wiki/Commands:tv)
  - - [uptime](https://github.com/MediaButler/MediaButler/wiki/Commands:uptime)
+ - [Support](https://github.com/MediaButler/MediaButler/wiki/Support)
