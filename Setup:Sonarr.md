@@ -4,6 +4,7 @@ Table of contents:
 1. [Introduction](#introduction)
 2. [Getting the Information I need](#getting-the-information-i-need)
 3. [Setting the bot](#setting-the-bot)
+4. [So what now?](#so-what-now)
 
 ## Introduction
 
