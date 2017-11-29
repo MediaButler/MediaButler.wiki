@@ -17,7 +17,7 @@ Table of contents
 
 ### Permissions and Requirements
 
-  Minimum permission level: 3 (Administrator Role)
+  Minimum permission level: 0 (Everyone)
 
   Depends on: [PlexPy](https://github.com/MediaButler/MediaButler/wiki/Setup:PlexPy)
 
