@@ -6,7 +6,7 @@
  - - [PlexPy](https://github.com/MediaButler/MediaButler/wiki/Setup:PlexPy)
  - - [Radarr](https://github.com/MediaButler/MediaButler/wiki/Setup:Radarr)
  - - [Sonarr](https://github.com/MediaButler/MediaButler/wiki/Setup:Sonarr)
-[Commands](https://github.com/MediaButler/MediaButler/wiki/Commands)
+ - [Commands](https://github.com/MediaButler/MediaButler/wiki/Commands)
  - - [addfilm](https://github.com/MediaButler/MediaButler/wiki/Commands:addfilm)
  - - [addtv](https://github.com/MediaButler/MediaButler/wiki/Commands:addtv)
  - - [album](https://github.com/MediaButler/MediaButler/wiki/Commands:album)
