@@ -1,8 +1,6 @@
 # Sonarr
 
-
-
-## Introduction
+### Introduction
 
 To setup Sonarr to work on certain commands (like. addtv) we must configure MediaButler with some information.
 MediaButler requires the following information to act correctly:
@@ -15,7 +13,7 @@ MediaButler requires the following information to act correctly:
 Otherwise you will end up with an error that looks something like this:
 ![sonarr-addtv-fail](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/sonarr-addtv-fail.png)
 
-## Getting the Information I need
+### Getting the Information I need
 
 Getting the URL from Sonarr is relatively easy, it can be built from the information provided in this screen:
 ![sonarr-settings-general](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/sonarr-settings-general.png)
@@ -29,7 +27,7 @@ The DefaultProfileId is a minor level of complexity, however using the informati
 From what comes back out you need to find the "name" of the profile you want then underneath it (under items) you will see "id", it's this id that you want to use. In my instance the Profile I wanted was "HDTV-720p" which on a default Sonarr installation is ProfileID "3"
 
 
-## Setting the information
+### Setting the information
 
 Go to the bot on Discord and perform the following commands:
 
@@ -44,6 +42,6 @@ You should get a response that looks something like this:
 This marks the end of setting up your bot.
 
 
-## So what now?
+### So what now?
 
 There are several commands that use the Sonarr API, to which we will update with later...
