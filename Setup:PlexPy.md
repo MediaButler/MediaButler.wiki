@@ -20,9 +20,11 @@ Otherwise you will end up with an error that looks something like this:
 ## Getting the Information I need
 
 Getting the information from PlexPy is easy, it can be built from the information provided in this screen:
+
 ![plexpy-settings-web](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/plexpy/plexpy-settings-web.png)
 
 and this screen:
+
 ![plexpy-settings-access](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/plexpy/plexpy-settings-access.png)
 
 From these screenshots, we can take our URL to be `http://127.0.0.1:8181/plexpy` and our apikey to be `f1249c9ecba548d01aee6a32734364d7`
