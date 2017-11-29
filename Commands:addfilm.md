@@ -24,6 +24,8 @@ Table of contents
 
 ### Examples
 
+Input examples:
+
     !addfilm tt0078748
     
     !addfilm tt0078748 HDTV-1080p
