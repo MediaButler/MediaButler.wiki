@@ -14,7 +14,7 @@ Since these subjects are covered deeper in other topics, we will keep this quite
 Then invite bot to your server
 `https://discordapp.com/oauth2/authorize?&client_id=<DISCORD_APP_ID>&scope=bot&permissions=0`
 
-Replace `<DISCORD_APP_ID>` with the App ID from the Install:Discord page
+Replace `<DISCORD_APP_ID>` with the App ID from the [Install:Discord](https://github.com/MediaButler/MediaButler/wiki/Install:Discord) page
 
 ### Starting the bot
 To start the bot it's quite simple just run
