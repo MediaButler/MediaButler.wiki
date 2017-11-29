@@ -16,9 +16,11 @@ Table of contents
 
 ### Permissions and Requirements
 
-Minimum permission level: 3 (Administrator Role)
+  Minimum permission level: 3 (Administrator Role)
 
-Depends on: Radarr
+  Depends on: Radarr
+
+  Related Commands: [addfilm](https://github.com/MediaButler/MediaButler/wiki/Commands:addfilm)
 
 ### Examples
 
