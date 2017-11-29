@@ -24,11 +24,11 @@ Otherwise you will end up with an error that looks something like this:
 Getting the URL from Radarr is relatively easy, it can be built from the information provided in this screen:
 ![radarr-settings-general](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/radarr/radarr-settings-general.png)
 
-From this, we can take our URL to be `http://127.0.0.1:7878/radarr` and our apikey to be `9e13a7a0169f4bf1891292c14ee756b`
+From this, we can take our URL to be `http://127.0.0.1:7878/radarr` and our apikey to be `29ad92751c8a4debba7f61e9fb098775`
 
 To get the DefaultRootPath, you would just need to add where you wanted Movies to be saved to (which would likely be something like /mnt/media/FILM
 
-The DefaultProfileId is a minor level of complexity, however using the information we already know, it's is not too difficult to decipher a way we can get the ProfileId's from Sonarr. The url we would use on this instance would be `http://127.0.0.1:7878/radarr/api/profile?apikey=9e13a7a0169f4bf1891292c14ee756b`
+The DefaultProfileId is a minor level of complexity, however using the information we already know, it's is not too difficult to decipher a way we can get the ProfileId's from Sonarr. The url we would use on this instance would be `http://127.0.0.1:7878/radarr/api/profile?apikey=29ad92751c8a4debba7f61e9fb098775`
 
 From what comes back out you need to find the "name" of the profile you want then underneath it (under items) you will see "id", it's this id that you want to use. In my instance the Profile I wanted was one I created called "Disc" which on my installation is ProfileID "8"
 
@@ -38,7 +38,7 @@ From what comes back out you need to find the "name" of the profile you want the
 Go to the bot on Discord and perform the following commands:
 
     !set radarr.url http://127.0.0.1:7878/radarr
-    !set radarr.apikey 9e13a7a0169f4bf1891292c14ee756b
+    !set radarr.apikey 29ad92751c8a4debba7f61e9fb098775
     !set radarr.defaultprofileid 8
     !set radarr.defaultrootpath /mnt/media/FILM
 
