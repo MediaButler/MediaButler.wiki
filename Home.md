@@ -11,3 +11,7 @@ After installation, you will need to configure the bot to run on Discord, this w
 ### Setup
 
 Once you have completed the setup of the bot and connected it to Discord, you will need to configure each back-end plugin for it to work correctly. You can follow the guide at the [Setup](https://github.com/MediaButler/MediaButler/wiki/Setup) page
+
+### Commands
+
+Here we will provide an in depth view of the commands the bot supports, and examples of how to use said commands, for an overview of the commands and their info start with the [Commands](https://github.com/MediaButler/MediaButler/wiki/Commands) page
