@@ -45,7 +45,7 @@ Go to the bot on Discord and perform the following commands:
 You should get a response that looks something like this:
 ![sonarr-discord-setup](https://raw.githubusercontent.com/MediaButler/wiki-stuff/master/sonarr/sonarr-discord-setup.png)
 
-This marks the end of setting up your bot.
+This marks the end of setting up your bot for Sonarr.
 
 
 ### So what now?
