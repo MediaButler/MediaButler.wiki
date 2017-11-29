@@ -14,7 +14,6 @@
  - - [artist](https://github.com/MediaButler/MediaButler/wiki/Commands:artist)
  - - [ebook](https://github.com/MediaButler/MediaButler/wiki/Commands:ebook)
  - - [film](https://github.com/MediaButler/MediaButler/wiki/Commands:film)
- - - [help](https://github.com/MediaButler/MediaButler/wiki/Commands:help)
  - - [history](https://github.com/MediaButler/MediaButler/wiki/Commands:history)
  - - [kill](https://github.com/MediaButler/MediaButler/wiki/Commands:kill)
  - - [manga](https://github.com/MediaButler/MediaButler/wiki/Commands:manga)
