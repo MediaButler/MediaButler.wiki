@@ -20,7 +20,7 @@ Table of contents
 
   Depends on: Radarr
 
-  Related Commands: [addfilm](https://github.com/MediaButler/MediaButler/wiki/Commands:addfilm)
+  Related Commands: [film](https://github.com/MediaButler/MediaButler/wiki/Commands:film)
 
 ### Examples
 
