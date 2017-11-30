@@ -22,3 +22,22 @@ docker create \
 
 ### Info
 * To monitor the logs of the container in realtime `docker logs -f mediabutler`.
+
+### Persistent config issue
+* Right now, the settings.sqlite file is not persistent through container destruction and recreation, or the use of Docker-Compose.
+
+* If you do this, it works:
+
+1. Create container
+2. Start container
+3. It generates healthy settings.sqlite
+4. Copy that settings.sqlite from the container to /home/mediabutler/config/settings.sqlite
+5. Stop and remove the container
+6. Create the container again, but with -v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+7. Set a config item, IE: plexpy url
+8. Stop and remove container
+9. Create the container again with -v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+10. Start container
+11. Check settings, plexpy url item remains
+
+* We have an open issue to try and address this, but this is the only way around this for right now.
