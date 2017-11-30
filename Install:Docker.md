@@ -27,7 +27,7 @@ docker create \
 * Right now, the settings.sqlite file is not persistent through container destruction and recreation, or the use of Docker-Compose.
 
 * If you do this, it works:
-
+```
 1. Create container
 2. Start container
 3. It generates healthy settings.sqlite
@@ -39,5 +39,6 @@ docker create \
 9. Create the container again with -v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
 10. Start container
 11. Check settings, plexpy url item remains
-
+12. Proceed to configure all other settings
+```
 * We have an open issue to try and address this, but this is the only way around this for right now.
