@@ -34,12 +34,14 @@ If you do this, it works (This example uses /home/mediabutler/config for the app
 1. Copy that settings.sqlite from the container to:
    1. `/home/mediabutler/config/settings.sqlite`
 1. Stop and remove the container
-1. Create the container again, but with `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
+1. Create the container again, but with:
+   1. `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
 1. Set a config item, IE: plexpy url
 1. Stop and remove container
-1. Create the container again with `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
+1. Create the container again with:
+   1. `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
 1. Start container
-1. Check settings, plexpy url item remains
+1. Check settings by issuing the `!set` command and check the container logs. You should see that the plexpy url item remains
 1. Proceed to configure all other settings
 
 We have an open issue to try and address this, but this is the only way around this for right now.
