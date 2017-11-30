@@ -27,7 +27,7 @@ docker create \
 Right now, the settings.sqlite file is not persistent through container destruction and recreation, or the use of Docker-Compose.
 
 If you do this, it works:
-```
+
 1. Create container
 1. Start container
 1. It generates healthy settings.sqlite
@@ -40,6 +40,5 @@ If you do this, it works:
 1. Start container
 1. Check settings, plexpy url item remains
 1. Proceed to configure all other settings
-```
 
 We have an open issue to try and address this, but this is the only way around this for right now.
