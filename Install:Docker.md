@@ -26,17 +26,17 @@ docker create \
 ### Persistent config issue
 Right now, the settings.sqlite file is not persistent through container destruction and recreation, or the use of Docker-Compose.
 
-If you do this, it works:
+If you do this, it works (This example uses /home/mediabutler/config for the app data directory, so update accordingly):
 
 1. Create container
 1. Start container
 1. It generates healthy settings.sqlite
-1. Copy that settings.sqlite from the container to /home/mediabutler/config/settings.sqlite
+1. Copy that settings.sqlite from the container to `/home/mediabutler/config/settings.sqlite`
 1. Stop and remove the container
-1. Create the container again, but with -v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+1. Create the container again, but with `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
 1. Set a config item, IE: plexpy url
 1. Stop and remove container
-1. Create the container again with -v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+1. Create the container again with `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
 1. Start container
 1. Check settings, plexpy url item remains
 1. Proceed to configure all other settings
