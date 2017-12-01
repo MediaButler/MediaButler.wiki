@@ -5,6 +5,7 @@ Docker image created for the [MediaButler](https://github.com/MediaButler/MediaB
 This app requires that you have your own Discord Server that you can create a new app for. The TOKEN utilized by the container is from the process of setting up the MediaButler app with your Discord Server. Instructions for doing this can be found [HERE](https://github.com/MediaButler/MediaButler/wiki/Install:Discord).
 
 ### Usage
+#### Standard Container
 ```
 docker create \
   --name=mediabutler \
@@ -13,6 +14,26 @@ docker create \
   -e PREFIX=<command prefix> \
   mediabutler/mediabutler
 ```
+
+#### Docker Compose
+**NOTE:** You **MUST** perform the steps listed below for the persistent config issue **BEFORE** you use Docker Compose
+
+```
+version: "3.4"
+services:
+
+  mediabutler:
+    image: mediabutler/mediabutler
+    container_name: mediabutler
+    restart: on-failure
+    volumes:
+      - /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+    environment:
+      - TOKEN=Mzg1NjIyMjkwMDg1MzE0NTYw.DQECcw.uo5n6DModLNnM-2Bqiv1_Gug58M
+      - PREFIX=!
+```
+
+The `version` you use for the docker-compose.yml file is dependent upon the version of Docker you have installed. More info on that can be found [HERE](https://github.com/docker/compose/releases "Docker Compose versions")
 
 ### Parameters
 * `--name` - The name of the container - Call it whatever you want.
