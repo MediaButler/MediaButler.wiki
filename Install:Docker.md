@@ -29,7 +29,7 @@ services:
     volumes:
       - /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
     environment:
-      - TOKEN=Mzg1NjIyMjkwMDg1MzE0NTYw.DQECcw.uo5n6DModLNnM-2Bqiv1_Gug58M
+      - TOKEN=XXXXXXXXXXXXXXXXXXXXXXX
       - PREFIX=!
 ```
 
