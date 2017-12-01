@@ -16,8 +16,16 @@ docker create \
 ```
 
 #### Docker Compose
-**NOTE:** You **MUST** perform the steps listed below for the persistent config issue **BEFORE** you use Docker Compose
+**NOTE:** You **MUST** perform steps 1-5 listed below for the persistent config issue **BEFORE** you use Docker Compose
 
+##### Instructions
+1. Create directory for this Docker Compose container
+  1. IE: `/var/lib/docker/MediaButler`
+1. Move into that dir: `cd /var/lib/docker/MediaButler`
+1. Create `docker-compose.yml` file
+1. Run: `docker-compose up -d`
+
+##### Example docker-compose.yml file
 ```
 version: "3.4"
 services:
