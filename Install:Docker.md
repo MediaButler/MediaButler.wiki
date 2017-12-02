@@ -60,8 +60,8 @@ If you do this, it works (This example uses /home/mediabutler/config for the app
 1. Create container
 1. Start container
 1. It generates healthy settings.sqlite
-1. Copy that settings.sqlite from the container to:
-   1. `/home/mediabutler/config/settings.sqlite`
+1. Copy that settings.sqlite from the container to the app data dir:
+   1. `docker cp mediabutler:/opt/MediaButler/settings.sqlite /home/mediabutler/config/settings.sqlite`
 1. Stop and remove the container
 1. Create the container again, but with:
    1. `-v /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw`
