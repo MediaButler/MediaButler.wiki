@@ -74,3 +74,9 @@ If you do this, it works (This example uses /home/mediabutler/config for the app
 1. Proceed to configure all other settings
 
 We have an open issue to try and address this, but this is the only way around this for right now.
+
+### Shell access
+`/bin/sh` access is available if you need it by exec'ing to the container:
+```
+docker exec -it mediabutler /bin/sh
+```
