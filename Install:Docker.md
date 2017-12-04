@@ -12,13 +12,11 @@ docker create \
   --restart=on-failure \
   -e TOKEN=<discord token> \
   -e PREFIX=<command prefix> \
+  -e CONFIG_PATH=<app data path> \
   mediabutler/mediabutler
 ```
 
 #### Docker Compose
-**NOTE:** You **MUST** perform steps 1-5 listed below for the persistent config issue **BEFORE** you use Docker Compose
-
-##### Instructions
 1. Create directory for this Docker Compose container
   1. IE: `/var/lib/docker/MediaButler`
 1. Move into that dir: `cd /var/lib/docker/MediaButler`
@@ -39,6 +37,7 @@ services:
     environment:
       - TOKEN=XXXXXXXXXXXXXXXXXXXXXXX
       - PREFIX=!
+      - CONFIG_PATH=/config
 ```
 
 The `version` you use for the docker-compose.yml file is dependent upon the version of Docker you have installed. More info on that can be found [HERE](https://github.com/docker/compose/releases "Docker Compose versions")
@@ -48,9 +47,20 @@ The `version` you use for the docker-compose.yml file is dependent upon the vers
 * `--restart=on-failure` Container restart mode - Docker attempts to restarts the container if the container returns a non-zero exit code. More info [HERE](https://docs.docker.com/engine/admin/start-containers-automatically/ "HERE") on container restart policies.
 * `-e TOKEN` - Your Discord token - This is needed for the bot to work with your Discord Server.
 * `-e PREFIX` The command prefix character - This is what you want to prefix the commands for the bot, IE: !, ?, +, -, >, etc.
+* `-e CONFIG_PATH` - App data path for persistently storing the settings, IE: `/config`.
 
 ### Info
 * To monitor the logs of the container in realtime `docker logs -f mediabutler`.
+
+
+## THIS SHOULD NOW BE SOLVED
+If you have issues now when trying to update a setting via Discord, IE:
+```
+Unable to update: SQLITE_CANTOPEN: unable to open database file
+Unable to update: SQLITE_READONLY: attempt to write a readonly database
+```
+
+Try deleting your `settings.sqlite` file and restarting the container.
 
 ### Persistent config issue
 Right now, the settings.sqlite file is not persistent through container destruction and recreation, or the use of Docker-Compose.
