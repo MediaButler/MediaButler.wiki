@@ -33,7 +33,7 @@ services:
     container_name: mediabutler
     restart: on-failure
     volumes:
-      - /home/mediabutler/config/settings.sqlite:/opt/MediaButler/settings.sqlite:rw
+      - /home/mediabutler/config:/config:rw
     environment:
       - TOKEN=XXXXXXXXXXXXXXXXXXXXXXX
       - PREFIX=!
