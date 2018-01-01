@@ -11,7 +11,7 @@ The file will contain all the variables that are configurable. Filled out would 
         "logchannel": "",
         "omdb_apikey": "",
         "thetvdb": {
-            "url": "",
+            "url": "", // Left blank here. Is not used internally yet. Safe to leave blank.
             "apikey": "" // Left blank here, is included with default configuration.
         },
         "tautulli": {
