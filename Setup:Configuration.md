@@ -7,9 +7,9 @@ The file will contain all the variables that are configurable. Filled out would 
     {
         "prefix": "!",
         "type": "private",
-        "uuidv4": "", // Left blank here, is included with default configuration.
+        "uuidv4": "", // Left blank here, made when bot joins server.
         "logchannel": "",
-        "omdb_apikey": "",
+        "omdb_apikey": "", // Left blank here, is included with default configuration.
         "thetvdb": {
             "url": "", // Left blank here. Is not used internally yet. Safe to leave blank.
             "apikey": "" // Left blank here, is included with default configuration.
