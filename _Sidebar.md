@@ -5,5 +5,6 @@
  - [Setup](https://github.com/MediaButler/MediaButler/wiki/Setup)
  - - [Configuration](https://github.com/MediaButler/MediaButler/wiki/Setup:Configuration)
  - [Commands](https://github.com/MediaButler/MediaButler/wiki/Commands)
-
+ - - [Bot](https://github.com/MediaButler/MediaButler/wiki/Commands:Bot)
+ - - - [Version](https://github.com/MediaButler/MediaButler/wiki/Commands:Bot:Version)
  - [Support](https://github.com/MediaButler/MediaButler/wiki/Support)
